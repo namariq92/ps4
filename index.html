@@ -13,12 +13,12 @@ var fwVersion = isPS4 ? match[1] : "Unknown";
 var fwNum = parseFloat(fwVersion);
 
 function onScriptError() {
-    msgs.innerHTML = "Content not Found! - Clear Browser Data and Re-Install Cache ...";
+    msgs.innerHTML = "لم يتم العثور على المحتوى! - يرجى مسح بيانات المتصفح وإعادة تثبيت الذاكرة المؤقتة ...";
 }
 
 if (!isPS4) {
     document.addEventListener("DOMContentLoaded", () => {
-        msgs.innerHTML = "Only for PS4 with Firmware 5.05 and 7.00 to 14.02";
+        msgs.innerHTML = "لأجهزة بلي ستيشن 4 ذات الإصدار 5.05 ومن 7.00 إلى 14.02 فقط";
     });
 } else {
     if (window.applicationCache.status == '0') {
@@ -30,7 +30,7 @@ if (!isPS4) {
             window.location.replace("cachewobkot.html");
         } else {
             document.addEventListener("DOMContentLoaded", () => {
-                msgs.innerHTML = 'Unsupported Firmware: <span style="color: red;">' + fwVersion + '</span>';
+                msgs.innerHTML = 'إصدار النظام غير مدعوم: <span style="color: red;">' + fwVersion + '</span>';
             });
         }
     } else {
@@ -60,7 +60,7 @@ if (!isPS4) {
 <hr>
 <br>
 <h1 id=msgs style="font-size: 30px;margin-top: 77px;margin-bottom: 455px;">**جار تحميل غولد هين اصدار v2.4b18.14 ... يرجى الانتظار**</h1>
-<h1 style="margin-top: 43px;">Special Thanks to:<a href="https://twitter.com/_AlAzif" style="color: #f31414;margin-left: 10px;margin-right: 10px;">@_AlAzif</a>ChendoChap<a href="https://x.com/Kameleonre_" style="color: #f31414;margin-left: 10px;margin-right: 10px;">@Kameleonre_</a>SiSTR0 Abc ...</h1>
+<h1 style="margin-top: 43px;">شكر خاص إلى:<a href="https://twitter.com/_AlAzif" style="color: #f31414;margin-left: 10px;margin-right: 10px;">@_AlAzif</a>ChendoChap<a href="https://x.com/Kameleonre_" style="color: #f31414;margin-left: 10px;margin-right: 10px;">@Kameleonre_</a>SiSTR0 Abc ...</h1>
 <script>
 </script>
 </body>
